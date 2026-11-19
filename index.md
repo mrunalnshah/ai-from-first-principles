@@ -31,23 +31,9 @@ You can refer to labs related to each chapter, or you can see how to write the m
 What intelligence is, and how machines learn. (To be published)
 :::
 
-:::{card} Part 2 · Notations
-:link: part_2_notations/index.md
-Something we use frequently in this book
-:::
-
-:::{card} Part 3 · Mathematics: Fundamentals of AI
-:link: part_3_math-fundamentals/index.md
-Core of a Linear Regression model is $y = \vec{X} . \vec{w} + b$ which is a line. Learning Math is important.
-:::
-
-:::{card} Part 5 · Machine Learning
-:link: part_5_machine-learning/index.md
-Learn Machine Learing: Linear Regression, Logistic Regression, etc... from Scratch
-:::
-
-:::{card} New Chapters will be here!
-Wait and I will be back with something more fundamental.
+:::{card} Part 2 · Machine Learning
+:link: part_2_machine-learning/index.md
+Learn Machine Learing: Linear Regression, Polynomial Regression (or Function Regression), Logistic Regression, Neural Networks, etc... from Scratch
 :::
 
 ::::
