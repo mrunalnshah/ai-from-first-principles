@@ -12,20 +12,11 @@ site:
 :::::{div}
 :class: text-center
 
-::::{div}
-:class: text-xs uppercase font-semibold opacity-70
-Open notes on AI · Math · Code
-::::
+{span .text-xs .uppercase .font-semibold .opacity-70}`Open notes on AI · Math · Code`
 
-::::{div}
-:class: text-5xl font-semibold
-AI from First Principles
-::::
+{span .text-5xl .font-semibold}`AI from First Principles`
 
-::::{div}
-:class: text-xl italic opacity-80
-Don't just use models. Understand why they work.
-::::
+{span .text-xl .italic .opacity-80}`Don't just use models. Understand why they work.`
 
 {button}`Start Reading <index.md>` {button}`Code <https://github.com/mrunalnshah/ai-from-first-principles/tree/master/libcode>`
 :::::
