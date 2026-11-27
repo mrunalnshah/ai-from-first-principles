@@ -1,6 +1,7 @@
 version: 1
 project:
   toc:
+    - file: landing.md                  # landing page (site home)
     - file: index.md
 
     # Part 1 - Intro to Intelligence
