@@ -18,7 +18,7 @@ site:
 
 Each chapter combines theory, equations, diagrams and runnable code, so you can see why a model works, not only how to use it.
 
-{button}`Start reading <part_2_machine-learning/index.md>` {button}`About this book <index.md>` {button}`libcode on GitHub <https://github.com/mrunalnshah/ai-from-first-principles/tree/master/libcode>`
+{button}`Start Reading <index.md>` {button}`Code <https://github.com/mrunalnshah/ai-from-first-principles/tree/master/libcode>`
 :::::
 
 :::::{div}
@@ -46,13 +46,6 @@ What intelligence is, and how machines learn.
 :::{card} Part 2 · Machine Learning
 :link: part_2_machine-learning/index.md
 Linear, polynomial and logistic regression, fitting data well, and neural networks, built from scratch.
-:::
-
-:::{card} Part 3 · Mathematical Foundations
-:link: part_X_mathematical-foundation/index.md
-Linear algebra, calculus, probability and statistics.
-
-*Coming soon*
 :::
 
 ::::
