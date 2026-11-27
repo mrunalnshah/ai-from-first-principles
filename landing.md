@@ -9,9 +9,9 @@ site:
   hide_authors: true
 ---
 
-::::::{grid} 1 1 2 2
-
 :::::{div}
+:class: text-center
+
 # AI from First Principles
 
 **Math, theory and code for AI, from first principles.**
@@ -22,19 +22,65 @@ Each chapter combines theory, equations, diagrams and runnable code, so you can 
 :::::
 
 :::::{div}
-```{image} _static/chinchilla_mascot_assets/logo-light.png
-:alt: The book's chinchilla mascot
-:width: 260px
-:align: center
-:class: no-zoom invert-on-dark
+:class: text-center
+
+## From a scatter plot to a neural network
+:::::
+
+<!-- The canvas is generated from six chapter diagrams (light and dark versions). -->
+:::::{div}
+:class: col-page
+
+```{image} _static/landing/canvas-light.svg
+:alt: Six hand-drawn diagrams from the book, connected by arrows. A scatter plot of house prices, a line fitted through it, gradient descent on a cost curve, a curved decision boundary, a well-fitted curve between underfitting and overfitting, and a small neural network.
+:width: 100%
+:class: dark:hidden
+```
+
+```{image} _static/landing/canvas-dark.svg
+:alt: Six hand-drawn diagrams from the book, connected by arrows. A scatter plot of house prices, a line fitted through it, gradient descent on a cost curve, a curved decision boundary, a well-fitted curve between underfitting and overfitting, and a small neural network.
+:width: 100%
+:class: hidden dark:block
 ```
 :::::
 
-::::::
+::::{grid} 1 2 3 3
+
+:::{card} 1 · Start with data
+:link: part_2_machine-learning/chapter_3_linear-regression/index.md
+House sizes and prices: the points every model begins with.
+:::
+
+:::{card} 2 · Fit a line
+:link: part_2_machine-learning/chapter_3_linear-regression/index.md
+Linear regression finds the line that best explains the points.
+:::
+
+:::{card} 3 · Roll downhill
+:link: part_2_machine-learning/chapter_3_linear-regression/index.md
+Gradient descent lowers the cost, one small step at a time.
+:::
+
+:::{card} 4 · Draw a boundary
+:link: part_2_machine-learning/chapter_5_logistic-regression/index.md
+Logistic regression separates classes, even with curved boundaries.
+:::
+
+:::{card} 5 · Fit it well
+:link: part_2_machine-learning/chapter_6_fit-the-data-well/index.md
+Regularization steers between underfitting and overfitting.
+:::
+
+:::{card} 6 · Stack neurons
+:link: part_2_machine-learning/chapter_7_neural-networks/index.md
+Layers of simple units become a neural network.
+:::
+
+::::
 
 ## What's inside
 
-::::{grid} 1 1 3 3
+::::{grid} 1 1 2 2
 
 :::{card} Part 1 · What is Intelligence?
 :link: part_1_intro-to-intelligence/index.md
