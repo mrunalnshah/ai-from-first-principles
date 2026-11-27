@@ -12,11 +12,20 @@ site:
 :::::{div}
 :class: text-center
 
-# AI from First Principles
+::::{div}
+:class: text-xs uppercase font-semibold opacity-70
+Open notes on AI · Math · Code
+::::
 
-**Math, theory and code for AI, from first principles.**
+::::{div}
+:class: text-5xl font-semibold
+AI from First Principles
+::::
 
-Each chapter combines theory, equations, diagrams and runnable code, so you can see why a model works, not only how to use it.
+::::{div}
+:class: text-xl italic opacity-80
+Don't just use models. Understand why they work.
+::::
 
 {button}`Start Reading <index.md>` {button}`Code <https://github.com/mrunalnshah/ai-from-first-principles/tree/master/libcode>`
 :::::
@@ -25,6 +34,11 @@ Each chapter combines theory, equations, diagrams and runnable code, so you can 
 :class: text-center
 
 ## Straight from the notes
+
+::::{div}
+:class: text-sm opacity-70
+Hand-drawn diagrams, exactly as they appear in each chapter.
+::::
 :::::
 
 :::::{div}
